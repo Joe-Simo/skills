@@ -59,7 +59,7 @@ This is community-authored by `joe-simo`. It is not an official Vercel skill.
 
 ## License
 
-MIT. See `LICENSE`.
+GNU Affero General Public License v3.0 only (`AGPL-3.0-only`). See `LICENSE`.
 
 ## Install
 
